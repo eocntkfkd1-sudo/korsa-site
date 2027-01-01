@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Korsa — Missed-call text back + Google reviews for commercial HVAC</title>
-<meta name="description" content="Korsa answers every missed call with a text in about 60 seconds and requests a Google review after every finished job. Built for commercial HVAC and refrigeration companies. 14-day free pilot, $0 setup, no card needed. Plans from $199/month.">
+<title>Korsa — Missed-call text back for commercial HVAC</title>
+<meta name="description" content="Korsa texts back every missed call in about 60 seconds — with your booking link, or your on-call direct line for emergency calls. Built for commercial HVAC and refrigeration companies. Free 14-day pilot that starts when your system is live, $0 setup, no card required. Plans from $199/month.">
 <meta name="theme-color" content="#132833">
 <!-- Open Graph / Twitter card -->
-<meta property="og:title" content="Korsa — Missed-call text back + Google reviews for commercial HVAC">
-<meta property="og:description" content="Korsa answers every missed call with a text in about 60 seconds and requests a Google review after every finished job. Built for commercial HVAC and refrigeration companies. 14-day free pilot, $0 setup, no card needed. Plans from $199/month.">
+<meta property="og:title" content="Korsa — Missed-call text back for commercial HVAC">
+<meta property="og:description" content="Korsa texts back every missed call in about 60 seconds — with your booking link, or your on-call direct line for emergency calls. Built for commercial HVAC and refrigeration companies. Free 14-day pilot that starts when your system is live, $0 setup, no card required. Plans from $199/month.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://korsaflow.com/">
 <meta property="og:site_name" content="Korsa">
 <meta property="og:image" content="https://korsaflow.com/demo/korsa-hvac-60s-demo-poster.jpg">
 <meta property="og:image:alt" content="Every missed call gets a text in 60 seconds — sample text thread on a phone">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Korsa — Missed-call text back + Google reviews for commercial HVAC">
-<meta name="twitter:description" content="Korsa answers every missed call with a text in about 60 seconds and requests a Google review after every finished job. Built for commercial HVAC and refrigeration companies. 14-day free pilot, $0 setup, no card needed. Plans from $199/month.">
+<meta name="twitter:title" content="Korsa — Missed-call text back for commercial HVAC">
+<meta name="twitter:description" content="Korsa texts back every missed call in about 60 seconds — with your booking link, or your on-call direct line for emergency calls. Built for commercial HVAC and refrigeration companies. Free 14-day pilot that starts when your system is live, $0 setup, no card required. Plans from $199/month.">
 <meta name="twitter:image" content="https://korsaflow.com/demo/korsa-hvac-60s-demo-poster.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%23A8481A'/%3E%3Ctext x='32' y='46' font-family='Arial,Helvetica,sans-serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23fff'%3EK%3C/text%3E%3C/svg%3E">
 <style>
@@ -295,6 +295,17 @@ h1,h2,h3{text-wrap:balance}
 .footer-legal{margin-top:6px;display:flex;flex-wrap:wrap;gap:0 20px}
 .footer-copy{margin-top:2px;font-size:13.5px;color:#8FA1AA}
 
+/* ---------- pilot copy additions (2027-01-01) ---------- */
+.hero-note{margin:0 0 26px;padding:10px 14px;border-left:3px solid var(--copper);background:var(--paper-2);font-size:15px;font-weight:500;line-height:1.5;color:var(--ink-2);max-width:590px}
+.addon-note{margin-top:22px;padding:12px 16px;border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line-strong);font-size:14.5px;line-height:1.55;color:var(--body);max-width:860px}
+.addon-note b{color:var(--ink);font-weight:600}
+.positioning{margin-top:14px;font-size:15.5px;line-height:1.55;color:var(--body);max-width:640px}
+.pilot-timeline{list-style:none;margin:28px 0 0;padding:0;border-top:2px solid var(--ink);max-width:880px}
+.pilot-timeline li{display:grid;grid-template-columns:112px 1fr;gap:18px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.pilot-timeline .pt-day{font-family:var(--font-mono);font-size:11.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--copper);padding-top:3px}
+.pilot-timeline p{font-size:15.5px;color:var(--body)}
+@media (max-width:600px){.pilot-timeline li{grid-template-columns:1fr;gap:4px}}
+
 /* ---------- motion ---------- */
 @media (prefers-reduced-motion: no-preference){
   html{scroll-behavior:smooth}
@@ -378,11 +389,12 @@ h1,h2,h3{text-wrap:balance}
       <div class="hero-copy">
         <span class="kicker">For commercial HVAC &amp; refrigeration</span>
         <h1 id="hero-title">Missed calls become booked jobs.<span class="accent">In about 60 seconds.</span></h1>
-        <p class="lead">Korsa texts back every call your office misses — with your booking link — in about 60 seconds, then asks every finished job for a Google review. No app for your crews. Your phone number stays exactly as it is.</p>
+        <p class="lead">Korsa texts back every call your office misses in about 60 seconds — with your booking link, or your on-call direct line when the caller has an emergency like no cooling or a down walk-in cooler. No app for your crews. Your phone number stays exactly as it is.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#pilot">Start the 14-day free pilot</a>
           <a class="btn btn-outline" href="#demo">Watch the 60-second demo</a>
         </div>
+        <p class="hero-note">Your free 14-day pilot starts when your system is live — not when you sign up. No card required.</p>
         <ul class="trust-row">
           <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>14-day free pilot</li>
           <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>$0 setup fee</li>
@@ -410,9 +422,9 @@ h1,h2,h3{text-wrap:balance}
                   Missed call · office line · 2:14 PM
                 </span>
                 <div class="bubble out">Sorry we missed your call — how can we help? Reply here, or pick a time that works: <span class="lnk">yourcompany.com/book</span></div>
-                <div class="bubble in">Thursday at 2:00 works.</div>
-                <span class="sep">After the job is marked complete</span>
-                <div class="bubble out">Thanks for choosing [Your Company]! If everything went well, a quick Google review helps our crew a lot: <span class="lnk">g.page/r/your-company/review</span></div>
+                <div class="bubble in">Our walk-in cooler is down. Need someone today.</div>
+                <span class="sep">Urgent keyword detected — direct line</span>
+                <div class="bubble out">That sounds urgent. Call our on-call line now: <span class="lnk">(713) 555-0142</span>. A tech will pick up directly.</div>
               </div>
             </div>
           </div>
@@ -450,11 +462,11 @@ h1,h2,h3{text-wrap:balance}
         </li>
         <li>
           <div class="icon" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.8 6.2 20.9l1.1-6.5L2.6 9.8l6.5-.9L12 3Z"/></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2.5 20h19L12 3Z"/><path d="M12 9.5v4.5"/><circle cx="12" cy="16.8" r=".7"/></svg>
           </div>
           <div>
-            <h3>Happy customers mean to leave a review — and don't.</h3>
-            <p>Facility and property managers appreciate the work. Almost none of them get around to opening Google after a long day.</p>
+            <h3>The urgent call at 2 a.m. is the one that can't wait.</h3>
+            <p>A down walk-in cooler or a unit out overnight is an emergency. If nobody picks up, the caller starts dialing the next contractor right away.</p>
           </div>
         </li>
       </ul>
@@ -466,7 +478,7 @@ h1,h2,h3{text-wrap:balance}
     <div class="wrap">
       <div class="section-head">
         <h2 id="how-title">Three steps. Nothing for your team to open.</h2>
-        <p class="lead">Built on Twilio Studio and set up for your shop in about 3 business days.</p>
+        <p class="lead">Built on Twilio Studio. We build it in about 3 business days; texting goes live once the carrier approves A2P 10DLC registration.</p>
       </div>
       <div class="steps">
         <div class="step">
@@ -478,14 +490,14 @@ h1,h2,h3{text-wrap:balance}
         <div class="step">
           <div class="step-num" aria-hidden="true">2</div>
           <h3>Automatic text in about 60 seconds</h3>
-          <p>The caller gets one short text from a business number with your booking link — or they can simply reply and reach your office.</p>
+          <p>The caller gets one short text from your business number with your booking link — or they can simply reply and reach your office. If the message mentions an emergency, the text gives them your on-call direct line instead.</p>
           <small>One text per missed call</small>
         </div>
         <div class="step">
           <div class="step-num" aria-hidden="true">3</div>
-          <h3>Booked, then reviewed</h3>
-          <p>The booking lands on your calendar. When the job is marked complete, the customer gets one text with your Google review link.</p>
-          <small>Same link for every finished job</small>
+          <h3>Booked on your calendar</h3>
+          <p>The caller picks a time that works, and the booking lands on your calendar. Nothing for your team to log in to.</p>
+          <small>Optional review requests: separate add-on</small>
         </div>
       </div>
 
@@ -495,8 +507,8 @@ h1,h2,h3{text-wrap:balance}
           <blockquote>Hi, this is [Your Company] — sorry we missed your call. Reply here and we'll get right back to you, or pick a time that works: yourcompany.com/book</blockquote>
         </div>
         <div class="sample">
-          <div class="s-label">Review request after the job</div>
-          <blockquote>Thanks for choosing [Your Company]! If everything went well, a quick Google review helps our crew a lot: g.page/r/your-company/review</blockquote>
+          <div class="s-label">Urgent call auto text</div>
+          <blockquote>That sounds urgent — call our on-call line now: (713) 555-0142. A tech will pick up directly.</blockquote>
         </div>
       </div>
     </div>
@@ -515,11 +527,11 @@ h1,h2,h3{text-wrap:balance}
         </li>
         <li class="feat">
           <svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
-          <div><b>A booking link in every text</b><span>Callers pick a time that works instead of leaving a voicemail and waiting.</span></div>
+          <div><b>A booking link for routine calls</b><span>Callers pick a time that works instead of leaving a voicemail and waiting.</span></div>
         </li>
         <li class="feat">
           <svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
-          <div><b>Google review requests after every finished job</b><span>One text per completed job, same link, no rating filter.</span></div>
+          <div><b>Urgent calls routed to your direct line</b><span>Keywords like no cooling, no heat, or a down walk-in cooler get your on-call number instead of a booking link.</span></div>
         </li>
         <li class="feat">
           <svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
@@ -531,9 +543,10 @@ h1,h2,h3{text-wrap:balance}
         </li>
         <li class="feat">
           <svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
-          <div><b>A simple monthly summary</b><span>Missed calls, texts sent, bookings, and new reviews in one email.</span></div>
+          <div><b>A simple monthly summary</b><span>Missed calls, texts sent, and booked jobs in one email — plus new reviews if you add review requests.</span></div>
         </li>
       </ul>
+      <p class="addon-note"><b>Optional add-on — Google review requests.</b> One text per finished job with the same review link and no rating filter. Requires A2P 10DLC registration and explicit customer consent, and is not included in the free 14-day pilot.</p>
     </div>
   </section>
 
@@ -542,7 +555,7 @@ h1,h2,h3{text-wrap:balance}
     <div class="wrap demo-grid">
       <div>
         <h2 id="demo-title">Don't take our word for it. Watch the 60-second demo.</h2>
-        <p class="lead">See a missed call answered by text in under a minute, and a Google review request go out after every finished job.</p>
+        <p class="lead">See a missed call answered by text in under a minute. The optional Google review request is shown at the end of the clip.</p>
         <div class="demo-links">
           <a href="https://korsaflow.com/demo/korsa-hvac-60s-demo.mp4">Open the demo video file (MP4)</a>
           <a href="https://korsaflow.com/korsa-hvac-onepager.pdf">Download the one-page summary (PDF)</a>
@@ -564,7 +577,7 @@ h1,h2,h3{text-wrap:balance}
     <div class="wrap">
       <div class="section-head">
         <h2 id="pricing-title">Simple pricing. Month-to-month.</h2>
-        <p class="lead">Both plans start the same way: a 14-day free pilot with $0 setup and no card needed. You only move to a paid plan if you say yes after the two weeks.</p>
+        <p class="lead">Both plans start the same way: a free 14-day pilot that starts when your system is live — not when you sign up. $0 setup and no card required. You only move to a paid plan if you manually opt in.</p>
       </div>
 
       <div class="plans">
@@ -575,7 +588,7 @@ h1,h2,h3{text-wrap:balance}
           <p class="after">After the 14-day free pilot · $0 setup fee</p>
           <ul>
             <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>Missed-call text back with your booking link</li>
-            <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>Google review request after every finished job</li>
+            <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>Urgent calls routed to your direct line</li>
             <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>One office line</li>
             <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>Monthly email summary</li>
             <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>Texts included — up to about 500 a month per line</li>
@@ -614,7 +627,8 @@ h1,h2,h3{text-wrap:balance}
             <tr><th scope="row">Office lines or locations</th><td data-label="Starter">1</td><td data-label="Growth">Up to 3</td></tr>
             <tr><th scope="row">Missed-call text back</th><td data-label="Starter" class="yes">Included</td><td data-label="Growth" class="yes">Included</td></tr>
             <tr><th scope="row">Booking link in the text</th><td data-label="Starter" class="yes">Included</td><td data-label="Growth" class="yes">Included</td></tr>
-            <tr><th scope="row">Google review requests (every finished job)</th><td data-label="Starter" class="yes">Included</td><td data-label="Growth" class="yes">Included</td></tr>
+            <tr><th scope="row">Urgent calls → on-call direct line</th><td data-label="Starter" class="yes">Included</td><td data-label="Growth" class="yes">Included</td></tr>
+            <tr><th scope="row">Google review requests (optional add-on)</th><td data-label="Starter">Add-on*</td><td data-label="Growth">Add-on*</td></tr>
             <tr><th scope="row">Direct calendar sync</th><td data-label="Starter" class="no">—</td><td data-label="Growth" class="yes">Included</td></tr>
             <tr><th scope="row">Appointment reminder texts</th><td data-label="Starter" class="no">—</td><td data-label="Growth" class="yes">Included</td></tr>
             <tr><th scope="row">Monthly summary</th><td data-label="Starter">Email summary</td><td data-label="Growth">Monthly performance report + email/text check-in</td></tr>
@@ -624,7 +638,12 @@ h1,h2,h3{text-wrap:balance}
           </tbody>
         </table>
       </div>
-      <p class="pricing-fine">Prices are in US dollars. Both plans begin with the same 14-day free pilot — $0 setup, no card needed during the pilot. After that it's month-to-month, and you can cancel anytime.</p>
+      <ol class="pilot-timeline" aria-label="How the 14-day pilot runs">
+        <li><span class="pt-day">Go-live day</span><p>Your 14-day clock starts the day your system is live — not the day you sign up. A2P 10DLC registration can take a few business days, up to about two weeks; we handle the submission during setup.</p></li>
+        <li><span class="pt-day">Day 12</span><p>Verified performance report: real missed calls recovered → inquiries → booked and completed jobs, confirmed by your team. No estimated revenue and no multipliers.</p></li>
+        <li><span class="pt-day">Day 14</span><p>Manual opt-in to Starter at $199/month — zero surprise auto-charges. If you don't opt in, the texts simply stop.</p></li>
+      </ol>
+      <p class="pricing-fine">Prices are in US dollars. Your free 14-day pilot starts when your system is live — not when you sign up. $0 setup, no card required. After the pilot it's month-to-month from $199/month, and you can cancel anytime. *Google review requests are an optional add-on that requires A2P 10DLC registration and explicit customer consent.</p>
     </div>
   </section>
 
@@ -632,30 +651,32 @@ h1,h2,h3{text-wrap:balance}
   <section class="section" id="setup" aria-labelledby="setup-title">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="setup-title">Live in about 3 business days.</h2>
-        <p class="lead">We do the build. You send a few details and keep running your shop the way you do now.</p>
+        <h2 id="setup-title">Built in about 3 business days. Live once A2P clears.</h2>
+        <p class="lead">We do the build. You send a few details and keep running your shop the way you do now. Your 14-day pilot starts the day your system is live — not the day you sign up.</p>
+        <p class="positioning">We're a small Korea-based remote team — no required sales calls or monthly check-in meetings. Your phone number stays yours.</p>
       </div>
       <div class="spec-sheet">
         <div class="spec-col">
           <h3>What we need from you</h3>
           <ul class="checklist">
             <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg><span><b>Your main business phone number</b> — we'll tell you the exact forwarding or call-tracking step.</span></li>
-            <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg><span><b>Your Google Business Profile link</b></span></li>
-            <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg><span><b>The calendar or booking tool you already use</b> — Google Calendar, ServiceTitan, Housecall Pro, and the like.</span></li>
+            <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg><span><b>Your on-call direct line and what counts as an emergency</b> — for example no cooling, no heat, or a down walk-in cooler.</span></li>
+            <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg><span><b>The calendar or booking tool you already use</b> — Google Calendar, ServiceTitan, Housecall Pro, and the like. If you don't have one, we'll set up a simple booking link that asks callers to reply with a time.</span></li>
             <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg><span><b>Business name and service area</b></span></li>
             <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg><span><b>The sender name you want texts to come from</b></span></li>
+            <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg><span><b>Optional add-on only:</b> your Google Business Profile link — needed only if you add Google review requests after the pilot.</span></li>
           </ul>
         </div>
         <div class="spec-col">
           <h3>What we handle</h3>
           <ul class="checklist">
-            <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg><span>Building your missed-call text back and review request flows on Twilio Studio</span></li>
+            <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg><span>Building your missed-call text back and emergency direct-line routing flow on Twilio Studio</span></li>
             <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg><span>Submitting your A2P 10DLC brand and campaign registration with Twilio</span></li>
             <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg><span>Walking you through the forwarding step on your existing line</span></li>
             <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg><span>Testing it with you on your own line before the pilot starts</span></li>
           </ul>
           <div class="callout">
-            <b>One timing note:</b> US carriers require A2P 10DLC brand and campaign registration before business texts can go out. We submit it during setup; approval can take a few business days, up to about two weeks. Your existing number stays exactly where it is — setup only adds one forwarding or call-tracking rule on your line.
+            <b>One timing note:</b> US carriers require A2P 10DLC brand and campaign registration before business texts can go out. We submit it during setup; approval can take a few business days, up to about two weeks. Your free 14-day pilot starts the day your system is live — not the day you sign up. Your existing number stays exactly where it is — setup only adds one forwarding or call-tracking rule on your line.
           </div>
         </div>
       </div>
@@ -666,13 +687,15 @@ h1,h2,h3{text-wrap:balance}
   <section class="section pilot" id="pilot" aria-labelledby="pilot-title">
     <div class="wrap pilot-grid">
       <div>
-        <h2 id="pilot-title">Start your free pilot.</h2>
-        <p class="lead" style="margin-top:16px">Tell us a little about your shop. We'll reply within one business day (Mon–Fri, Central Time) with next steps — and the 60-second demo video if you want it.</p>
+        <h2 id="pilot-title">Start your free 14-day pilot.</h2>
+        <p class="lead" style="margin-top:16px">Tell us a little about your shop. We'll reply within one business day (Mon–Fri, Central Time) with next steps — and the 60-second demo video if you want it. Your free 14-day pilot starts when your system is live — not when you sign up. No card required.</p>
         <ul class="pilot-points">
-          <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>No credit card needed during the pilot</li>
+          <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>14-day clock starts when your system is live — not when you sign up</li>
+          <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>No credit card required during the pilot</li>
           <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>$0 setup fee</li>
+          <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>Day 12 verified performance report, confirmed by your team</li>
+          <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>Manual opt-in to $199/mo Starter — zero surprise auto-charges</li>
           <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>No contract — month-to-month after the pilot</li>
-          <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>You only move to a paid plan if you say yes</li>
         </ul>
       </div>
 
@@ -747,11 +770,11 @@ h1,h2,h3{text-wrap:balance}
       <div class="faq">
         <details open>
           <summary>Will customers think it's spam? <span class="plus" aria-hidden="true"></span></summary>
-          <div class="ans"><p>It's the opposite of a blast. The only person who gets a text is someone who just called your office line and didn't get through. They get one short text within about 60 seconds, from a business number, with your shop's name and your booking link. If they reply, it comes straight to your office, and anyone can reply STOP to opt out.</p></div>
+          <div class="ans"><p>It's the opposite of a blast. The only person who gets a text is someone who just called your office line and didn't get through. They get one short text within about 60 seconds, from a business number, with your shop's name and your booking link — or your on-call direct line if their message says it's urgent. If they reply, it comes straight to your office, and anyone can reply STOP to opt out.</p></div>
         </details>
         <details>
           <summary>Is this legal? What about TCPA and A2P rules? <span class="plus" aria-hidden="true"></span></summary>
-          <div class="ans"><p>Here's what we do: the number is registered through Twilio's A2P 10DLC brand and campaign process before any texts go out. A text goes only to someone who just called the business, one text per missed call, with opt-out wording built in (replying STOP). We don't send marketing blasts or run text campaigns to lists.</p><p>We're not lawyers and can't give legal advice. If you want a legal opinion for your business, your own counsel should review — and we're happy to send you the exact wording of both texts.</p></div>
+          <div class="ans"><p>Here's what we do: the number is registered through Twilio's A2P 10DLC brand and campaign process before any texts go out. A text goes only to someone who just called the business, one text per missed call, with opt-out wording built in (replying STOP). We don't send marketing blasts or run text campaigns to lists. The optional Google review request add-on is only switched on after A2P 10DLC registration is in place and you confirm your customers' explicit consent.</p><p>We're not lawyers and can't give legal advice. If you want a legal opinion for your business, your own counsel should review — and we're happy to send you the exact wording of the texts.</p></div>
         </details>
         <details>
           <summary>Do we have to change our phone number? <span class="plus" aria-hidden="true"></span></summary>
@@ -759,19 +782,27 @@ h1,h2,h3{text-wrap:balance}
         </details>
         <details>
           <summary>Do you auto-charge my card after the 14 days? <span class="plus" aria-hidden="true"></span></summary>
-          <div class="ans"><p>No card, so there's nothing to charge. We don't ask for a card during the 14-day pilot, and setup is $0. If the pilot isn't a fit, the texts simply stop. If you want to keep it after the two weeks, you pick a plan — Starter at $199/month or Growth at $299/month — both month-to-month, cancel anytime.</p></div>
+          <div class="ans"><p>No. There's no card on file, so there's nothing to charge. Your free 14-day pilot starts when your system is live — not when you sign up — and setup is $0. If the pilot isn't a fit, the texts simply stop. If you want to keep it, you manually opt in to Starter at $199/month or Growth at $299/month — zero surprise auto-charges, month-to-month, cancel anytime.</p></div>
+        </details>
+        <details>
+          <summary>What is the Day 12 report? <span class="plus" aria-hidden="true"></span></summary>
+          <div class="ans"><p>On day 12 of your 14-day pilot we send a verified performance report: real missed calls recovered → inquiries → booked and completed jobs, confirmed by your team. No estimated revenue numbers and no multipliers. If you want to continue, you manually opt in to Starter at $199/month.</p></div>
+        </details>
+        <details>
+          <summary>Do we need sales calls or check-in meetings? <span class="plus" aria-hidden="true"></span></summary>
+          <div class="ans"><p>No. We're a small Korea-based remote team — no required sales calls or monthly check-in meetings. Everything is handled by email and text, we reply within one business day (Mon–Fri, Central Time), and your phone number stays yours.</p></div>
         </details>
         <details>
           <summary>Can we choose when the texts go out? <span class="plus" aria-hidden="true"></span></summary>
           <div class="ans"><p>Yes. You can have it run 24/7, or only after hours and weekends — whichever fits your shop. Every missed call gets its own text, and bookings stay in order on your calendar.</p></div>
         </details>
         <details>
-          <summary>Do you filter who gets a review request? <span class="plus" aria-hidden="true"></span></summary>
-          <div class="ans"><p>No. Every finished job gets the exact same review link, with no rating filter. That also keeps you on the right side of Google's policy on review gating.</p></div>
+          <summary>Are Google review requests included? <span class="plus" aria-hidden="true"></span></summary>
+          <div class="ans"><p>No — Google review requests are an optional add-on, not part of the free 14-day pilot. They are only switched on after A2P 10DLC registration is in place and you confirm your customers' explicit consent. If you add them, every finished job gets the exact same review link, with no rating filter — that keeps you on the right side of Google's policy on review gating.</p></div>
         </details>
         <details>
           <summary>Will my team have to learn a new app? <span class="plus" aria-hidden="true"></span></summary>
-          <div class="ans"><p>No. There's no app for your team to install or learn. The texts go out on their own, and you get a simple monthly summary of missed calls, texts sent, bookings and new reviews.</p></div>
+          <div class="ans"><p>No. There's no app for your team to install or learn. The texts go out on their own, and you get a simple monthly summary of missed calls, texts sent, and booked jobs — plus new reviews if you add review requests.</p></div>
         </details>
         <details>
           <summary>Will it work with our phone system? <span class="plus" aria-hidden="true"></span></summary>
@@ -779,11 +810,11 @@ h1,h2,h3{text-wrap:balance}
         </details>
         <details>
           <summary>How long does setup take? <span class="plus" aria-hidden="true"></span></summary>
-          <div class="ans"><p>The build takes about 3 business days once we have your details. US carriers also require A2P 10DLC brand and campaign registration for business texting; approval can take a few business days, up to about two weeks. We submit that registration for you during setup.</p></div>
+          <div class="ans"><p>The build takes about 3 business days once we have your details. US carriers also require A2P 10DLC brand and campaign registration for business texting; approval can take a few business days, up to about two weeks. We submit that registration for you during setup. Your free 14-day pilot starts the day your system is live — not the day you sign up.</p></div>
         </details>
         <details>
           <summary>What do you need from us to start? <span class="plus" aria-hidden="true"></span></summary>
-          <div class="ans"><p>Your main business phone number, your Google Business Profile link, the calendar or booking tool you already use, your business name and service area, and the sender name you want texts to come from. That's it.</p></div>
+          <div class="ans"><p>Your main business phone number, your on-call direct line and what counts as an emergency, the calendar or booking tool you already use, your business name and service area, and the sender name you want texts to come from. If you add Google review requests later, we'll also need your Google Business Profile link. That's it.</p></div>
         </details>
       </div>
     </div>
@@ -798,7 +829,7 @@ h1,h2,h3{text-wrap:balance}
         <span class="brand-mark" aria-hidden="true">K</span>
         <span class="brand-name">Korsa</span>
       </div>
-      <p class="footer-small">Korsa — missed-call text back and Google review requests for commercial HVAC and refrigeration companies. Built on Twilio Studio.</p>
+      <p class="footer-small">Korsa — missed-call text back and emergency direct-line routing for commercial HVAC and refrigeration companies. Optional Google review requests as an add-on. Built on Twilio Studio.</p>
     </div>
     <nav class="footer-links" aria-label="Footer">
       <a href="#how">How it works</a>
