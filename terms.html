@@ -5,33 +5,81 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Terms of Service — Korsa</title>
 <meta name="description" content="Terms of Service for Korsa (korsaflow.com).">
-<meta name="theme-color" content="#0B1226">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232F7CF6'/%3E%3Ctext x='32' y='45' font-family='Arial,Helvetica,sans-serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23fff'%3EK%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0F172A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231D4ED8'/%3E%3Cpath d='M21 17v30M22 34l16-17M24.5 32l15.5 16' fill='none' stroke='%23fff' stroke-width='5.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root { --navy:#0B1226; --blue:#2F7CF6; --ink:#1A2338; --muted:#5B6780; --line:#E3E8F2; --bg:#F6F8FC; }
-  * { box-sizing: border-box; }
-  body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.7; }
-  header { background:var(--navy); color:#fff; padding:18px 0; }
-  .wrap { max-width: 860px; margin: 0 auto; padding: 0 22px; }
-  .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:#fff; font-weight:800; letter-spacing:.08em; }
-  .brand-mark { display:inline-flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:8px; background:var(--blue); font-weight:800; letter-spacing:0; }
-  main { background:#fff; margin: 28px auto 40px; padding: 34px 28px 42px; border:1px solid var(--line); border-radius:14px; max-width:860px; }
-  h1 { font-size: 1.75rem; margin: 0 0 6px; letter-spacing:-.01em; }
-  .updated { color:var(--muted); font-size:.92rem; margin-bottom: 26px; }
-  h2 { font-size: 1.15rem; margin: 28px 0 8px; }
-  p, li { font-size: .98rem; }
-  ul { padding-left: 1.25rem; }
-  a { color: var(--blue); }
-  footer { color:var(--muted); font-size:.9rem; padding: 0 22px 42px; max-width:860px; margin:0 auto; }
-  footer a { color:var(--muted); }
+:root{--navy:#0F172A;--navy-2:#1E293B;--blue:#1D4ED8;--blue-dark:#1E40AF;--blue-soft:#EFF6FF;--bg:#F8FAFC;--line:#E2E8F0;--body:#475569;--muted:#64748B;--font:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;--mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);font-size:16px;line-height:1.75;color:var(--body);background:var(--bg);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,svg{max-width:100%;display:block}
+a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+a:hover{color:var(--blue-dark)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.wrap{width:100%;max-width:1208px;margin:0 auto;padding:0 24px}
+.site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:var(--navy)}
+.brand:hover{color:var(--navy);text-decoration:none}
+.brand-mark{width:30px;height:30px;flex:0 0 30px}
+.brand-name{font-size:20px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.header-nav{display:flex;align-items:center;gap:6px}
+.header-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;color:#334155;font-size:14.5px;font-weight:500;text-decoration:none;border-radius:8px}
+.header-nav a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;font-family:var(--font);font-size:14.5px;font-weight:600;line-height:1.15;border-radius:10px;border:1px solid transparent;cursor:pointer;text-decoration:none;text-align:center}
+.btn-primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn-primary:hover{background:var(--blue-dark);border-color:var(--blue-dark);color:#fff;text-decoration:none}
+main{max-width:860px;margin:56px auto 72px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:46px 52px 50px;box-shadow:0 12px 32px -12px rgba(15,23,42,.12)}
+main h1{font-size:clamp(1.8rem,3vw,2.15rem);font-weight:800;letter-spacing:-.03em;line-height:1.12;margin:0 0 8px;color:var(--navy)}
+main .updated{color:var(--muted);font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;margin:0 0 26px}
+main h2{font-size:1.12rem;font-weight:700;letter-spacing:-.01em;margin:30px 0 8px;color:var(--navy)}
+main p,main li{font-size:15px;line-height:1.75;color:var(--body)}
+main p{margin:0 0 12px}
+main ul{padding-left:1.25rem;margin:0 0 12px}
+main li{margin-bottom:6px}
+main strong{color:var(--navy)}
+.site-footer{background:var(--navy);color:#94A3B8;padding:48px 0 28px}
+.footer-grid{display:grid;grid-template-columns:1.5fr .8fr 1fr;gap:36px}
+.footer-brand{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+.footer-brand:hover{color:#fff;text-decoration:none}
+.footer-brand .brand-name{color:#fff}
+.footer-about{margin:14px 0 0;font-size:13px;line-height:1.65;color:#94A3B8;max-width:320px}
+.footer-addr{margin:12px 0 0;font-style:normal;font-size:12.5px;line-height:1.65;color:#64748B;max-width:300px}
+.footer-copy{margin:10px 0 0;font-size:12.5px;color:#64748B}
+.footer-col h3{font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#E2E8F0;margin:0 0 14px}
+.footer-col a{display:block;font-size:13.5px;line-height:1.5;color:#94A3B8;text-decoration:none;margin-bottom:9px}
+.footer-col a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{margin-top:32px;padding-top:18px;border-top:1px solid rgba(255,255,255,.08);font-size:12px;color:#64748B}
+.footer-bottom a{color:#64748B;text-decoration:none}
+.footer-bottom a:hover{color:#CBD5E1}
+@media (max-width:760px){
+  main{margin:28px 20px 48px;padding:28px 22px 34px;border-radius:14px}
+  .footer-grid{grid-template-columns:1fr;gap:26px}
+  .header-inner{height:64px}
+  .header-nav a.opt{display:none}
+}
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">K</span><span>KORSA</span></a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="Korsa home">
+      <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#1D4ED8"/><path d="M9.2 7.6v12.8M9.7 14.2l7.3-6.6M10.8 13.6l6.9 6.8" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="brand-name">Korsa</span>
+    </a>
+    <nav class="header-nav" aria-label="Main">
+      <a class="opt" href="/#pricing">Pricing</a>
+      <a class="opt" href="/#compliance">Compliance</a>
+      <a class="opt" href="/#faq">FAQ</a>
+      <a href="/">Home</a>
+      <a class="btn btn-primary" href="/#pilot">Start free pilot</a>
+    </nav>
   </div>
 </header>
+
 <main>
   <h1>Terms of Service</h1>
   <p class="updated">Last updated: January 1, 2027</p>
@@ -65,8 +113,33 @@
   <h2>9. Contact</h2>
   <p>Korsa — <a href="mailto:alex@korsaflow.com">alex@korsaflow.com</a> · <a href="mailto:ryan@korsaflow.com">ryan@korsaflow.com</a> · korsaflow.com</p>
 </main>
-<footer>
-  © 2027 Korsa · <a href="/">Home</a> · <a href="/terms.html">Terms of Service</a> · <a href="/privacy.html">Privacy Policy</a>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/" aria-label="Korsa home">
+          <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#1D4ED8"/><path d="M9.2 7.6v12.8M9.7 14.2l7.3-6.6M10.8 13.6l6.9 6.8" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="brand-name">Korsa</span>
+        </a>
+        <p class="footer-about">Missed-call text back and emergency direct-line routing for commercial HVAC and refrigeration companies. Optional Google review requests as an add-on. Built on Twilio Studio.</p>
+        <address class="footer-addr">5-5 Ttakjigol-gil, Pungsan-eup, Andong-si, Gyeongsangbuk-do 36622, South Korea</address>
+        <p class="footer-copy">© 2027 Korsa</p>
+      </div>
+      <nav class="footer-col" aria-label="Trust and legal">
+        <h3>Trust &amp; Legal</h3>
+        <a href="/#compliance">Compliance</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms of Service</a>
+      </nav>
+      <div class="footer-col" aria-label="Contact">
+        <h3>Contact</h3>
+        <a href="mailto:alex@korsaflow.com">alex@korsaflow.com</a>
+        <a href="mailto:ryan@korsaflow.com">ryan@korsaflow.com</a>
+        <a href="https://korsaflow.com/">korsaflow.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><a href="https://korsaflow.com/">korsaflow.com</a> · <a href="https://korsaworks.com/">korsaworks.com</a></div>
+  </div>
 </footer>
 </body>
 </html>
